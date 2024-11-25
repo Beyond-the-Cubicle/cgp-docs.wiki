@@ -1,7 +1,7 @@
 # 프로젝트 문서
 
 ## 개요
-- [프로젝트 소개](https://github.com/Beyond-the-Cubicle/cgp-docs/wiki/프로젝트-소개)
+- [프로젝트 소개](프로젝트-소개)
 - [기능 목록](Features)
 
 ## 사용법
