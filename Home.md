@@ -1,3 +1,4 @@
+# 프로젝트 소개
 
 CGP: Chulgeun Gil Planner (출근길플래너)
 
