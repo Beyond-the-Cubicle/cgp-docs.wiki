@@ -1,3 +1,5 @@
+<!-- 빈 주석으로 제목 숨기기 -->
+
 # 프로젝트 소개
 
 CGP: Chulgeun Gil Planner (출근길플래너)
